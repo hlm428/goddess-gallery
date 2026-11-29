@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-11-28",
+    "updatedAt": "2026-11-29",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -1695,6 +1695,40 @@
         }
       ],
       "addedAt": "2026-11-28"
+    },
+    {
+      "id": "chaeyoung",
+      "name": "孙彩瑛",
+      "originalName": "손채영 · Son Chae-young（CHAEYOUNG）",
+      "group": "TWICE",
+      "role": "歌手 · 主 Rapper · 副唱",
+      "countries": [
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "1999-04-23",
+      "height": "约 159–163 cm",
+      "weight": "未公开",
+      "bio": "1999 年生于韩国首尔，2015 年 10 月通过选秀节目《SIXTEEN》随 TWICE 出道，担任主 Rapper，是队内最早获得作词署名的成员，以绘画与创作才华著称；2025 年 9 月以首张个人专辑《LIL FANTASY vol.1》solo 出道，主打歌《SHOOT (Firecracker)》登上韩国 Circle 专辑榜第 3 名。",
+      "works": [
+        "《TT》（2016，TWICE）",
+        "《FANCY》（2019，TWICE）",
+        "《LIL FANTASY vol.1》（2025 个人专辑）",
+        "《SHOOT (Firecracker)》（2025 solo 主打）"
+      ],
+      "alias": "Chaeyoung / 채영",
+      "note": "身高各资料站说法不一（158–163 cm），此处取约值。",
+      "photos": [
+        {
+          "file": "images/chaeyoung-1.jpg",
+          "caption": "2022 年 Pearly Gates 品牌活动",
+          "credit": "Pearly Gates Korea",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:20220121%E2%80%94Chaeyoung_%EC%B1%84%EC%98%81_Campaign_Film,_Pearlygates_x_Twice_2022.jpg",
+          "addedAt": "2026-11-29"
+        }
+      ],
+      "addedAt": "2026-11-29"
     }
   ]
 }
