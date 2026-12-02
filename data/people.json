@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-02",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -1797,6 +1797,40 @@
         }
       ],
       "addedAt": "2026-12-01"
+    },
+    {
+      "id": "iroha",
+      "name": "外园彩羽",
+      "originalName": "호카조노 이로하 · Hokazono Iroha",
+      "alias": "Iroha / 이로하",
+      "group": "ILLIT",
+      "role": "歌手 · ILLIT 忙内 · 主舞",
+      "countries": [
+        "日本"
+      ],
+      "category": "kpop",
+      "birthDate": "2008-02-04",
+      "height": "158 cm",
+      "weight": "未公开",
+      "bio": "2023 年通过选秀节目《R U Next?》入选 ILLIT；2024 年 3 月随团以《Magnetic》出道，是队内忙内与主舞，此前在 JYP 练习约四年。",
+      "works": [
+        "《Magnetic》（2024 出道曲）",
+        "《I'll Like You》（2024）",
+        "《Almond Chocolate》（2025）",
+        "《Do the Dance》（2025）"
+      ],
+      "note": "",
+      "photos": [
+        {
+          "file": "images/iroha-1.jpg",
+          "caption": "2026 年机场出发",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:27082026_Iroha_ILLIT_Airport_Departure_1.png",
+          "addedAt": "2026-12-02"
+        }
+      ],
+      "addedAt": "2026-12-02"
     }
   ]
 }
