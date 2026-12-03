@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-02",
+    "updatedAt": "2026-12-03",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -1831,6 +1831,40 @@
         }
       ],
       "addedAt": "2026-12-02"
+    },
+    {
+      "id": "moka",
+      "name": "坂本舞白",
+      "originalName": "사카이 모카 · Sakai Moka",
+      "alias": "Moka / 모카",
+      "group": "ILLIT",
+      "role": "歌手 · ILLIT 成员",
+      "countries": [
+        "日本"
+      ],
+      "category": "kpop",
+      "birthDate": "2004-10-08",
+      "height": "162 cm",
+      "weight": "未公开",
+      "bio": "2023 年通过选秀节目《R U Next?》入选 ILLIT；2024 年 3 月随团以《Magnetic》出道，是队内两位日本成员之一，以表情表现力见长。",
+      "works": [
+        "《Magnetic》（2024 出道曲）",
+        "《Lucky Girl Syndrome》（2024）",
+        "《Cherish (My Love)》（2024）",
+        "《Almond Chocolate》（2025）"
+      ],
+      "note": "2026 年 4 月起因健康原因暂停活动，6 月再次休养；11 月底逐步恢复活动。",
+      "photos": [
+        {
+          "file": "images/moka-1.jpg",
+          "caption": "2026 年雅诗兰黛活动",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:26022026_ILLIT_MOKA_Estee_Lauder_1.png",
+          "addedAt": "2026-12-03"
+        }
+      ],
+      "addedAt": "2026-12-03"
     }
   ]
 }
