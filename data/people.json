@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-03",
+    "updatedAt": "2026-12-04",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -1865,6 +1865,40 @@
         }
       ],
       "addedAt": "2026-12-03"
+    },
+    {
+      "id": "yuna",
+      "name": "申有娜",
+      "originalName": "신유나 · Shin Yu-na",
+      "alias": "",
+      "group": "ITZY",
+      "role": "歌手 · ITZY 忙内 · 领舞 · 门面",
+      "countries": [
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "2003-12-09",
+      "height": "170 cm",
+      "weight": "未公开",
+      "bio": "2019 年 2 月随 ITZY 以《DALLA DALLA》出道，担任领舞、门面与忙内；出道前曾出演 BTS《Love Yourself》Highlight Reel。",
+      "works": [
+        "《DALLA DALLA》（2019 出道曲）",
+        "《WANNABE》（2020）",
+        "《LOCO》（2021）",
+        "《CAKE》（2023）"
+      ],
+      "note": "",
+      "photos": [
+        {
+          "file": "images/yuna-1.jpg",
+          "caption": "2026 年 7 月机场出发",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:10072026_YUNA_ITZY_AIRPORT_DEPARTURE_1.png",
+          "addedAt": "2026-12-04"
+        }
+      ],
+      "addedAt": "2026-12-04"
     }
   ]
 }
