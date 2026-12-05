@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-04",
+    "updatedAt": "2026-12-05",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -1899,6 +1899,40 @@
         }
       ],
       "addedAt": "2026-12-04"
+    },
+    {
+      "id": "yeji",
+      "name": "黄艺智",
+      "originalName": "황예지 · Hwang Ye-ji（Yeji）",
+      "group": "ITZY",
+      "role": "歌手 · ITZY 队长 · 主舞",
+      "countries": [
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "2000-05-26",
+      "height": "167 cm",
+      "weight": "未公开",
+      "bio": "2016 年加入 JYP 成为练习生，2019 年 2 月作为 ITZY 队长以《DALLA DALLA》出道，担任主舞；2025 年 3 月发行首张个人迷你专辑《Air》Solo 出道。",
+      "works": [
+        "《DALLA DALLA》（2019 出道曲）",
+        "《WANNABE》（2020）",
+        "《Air》（2025 个人 Solo 专辑）",
+        "《Girls Will Be Girls》（2025）"
+      ],
+      "alias": "Yeji / 예지 / Lucy Hwang",
+      "note": "",
+      "photos": [
+        {
+          "caption": "2025 年 11 月活动照",
+          "addedAt": "2026-12-05",
+          "file": "images/yeji-1.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:251110_Hwang_Yeji_from_ITZY.png"
+        }
+      ],
+      "addedAt": "2026-12-05"
     }
   ]
 }
