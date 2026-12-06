@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-05",
+    "updatedAt": "2026-12-06",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -1933,6 +1933,48 @@
         }
       ],
       "addedAt": "2026-12-05"
+    },
+    {
+      "id": "lia",
+      "name": "崔智秀",
+      "originalName": "최지수 · Choi Ji-su（Lia）",
+      "group": "ITZY",
+      "role": "歌手 · ITZY 主唱",
+      "countries": [
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "2000-07-21",
+      "height": "162 cm",
+      "weight": "未公开",
+      "bio": "2017 年通过 JYP 选秀成为练习生，2019 年 2 月作为 ITZY 主唱以《DALLA DALLA》出道；以清亮稳定的唱功著称，并为《衣袖红镶边》《还魂》等多部韩剧演唱 OST，2023 年 9 月因焦虑症暂停活动，2024 年 7 月回归。",
+      "works": [
+        "《DALLA DALLA》（2019 出道曲）",
+        "《WANNABE》（2020）",
+        "《Always Be Your Star》（《衣袖红镶边》OST，2022）",
+        "《Blue Flower》（《还魂》OST，2022）"
+      ],
+      "alias": "Lia / 리아 / Julia Choi",
+      "note": "",
+      "photos": [
+        {
+          "caption": "2024 年 10 月活动照",
+          "addedAt": "2026-12-06",
+          "file": "images/lia-1.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:241023_ITZY_Lia.jpg"
+        },
+        {
+          "caption": "2025 年 4 月活动照",
+          "addedAt": "2026-12-06",
+          "file": "images/lia-2.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Lia_of_Itzy,_April_17,_2025.png"
+        }
+      ],
+      "addedAt": "2026-12-06"
     }
   ]
 }
