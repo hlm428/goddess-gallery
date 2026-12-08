@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-07",
+    "updatedAt": "2026-12-08",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2017,6 +2017,48 @@
         }
       ],
       "addedAt": "2026-12-07"
+    },
+    {
+      "id": "chaeryeong",
+      "name": "李彩领",
+      "originalName": "이채령 · Lee Chae-ryeong（Chaeryeong）",
+      "group": "ITZY",
+      "role": "歌手 · ITZY 主舞",
+      "countries": [
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "2001-06-05",
+      "height": "166 cm",
+      "weight": "未公开",
+      "bio": "2013 年与姐姐李彩演一同参加 SBS《K-pop Star 3》，2015 年参加 JYP 选秀节目《SIXTEEN》；2019 年 2 月作为 ITZY 主舞以《DALLA DALLA》出道，以柔韧流畅的舞蹈风格著称，是队内公认的舞蹈担当。",
+      "works": [
+        "《DALLA DALLA》（2019 出道曲）",
+        "《WANNABE》（2020）",
+        "《ICY》（2019）",
+        "《SNEAKERS》（2022）"
+      ],
+      "alias": "Chaeryeong / 채령 / Judy Lee",
+      "note": "",
+      "photos": [
+        {
+          "caption": "2025 年 11 月首尔圣水洞活动照",
+          "addedAt": "2026-12-08",
+          "file": "images/chaeryeong-1.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:251110_Lee_Chaeryeong_from_ITZY.png"
+        },
+        {
+          "caption": "2024 年 10 月 G-SHOCK 活动照",
+          "addedAt": "2026-12-08",
+          "file": "images/chaeryeong-2.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:241023_ITZY_Chaeryeong.jpg"
+        }
+      ],
+      "addedAt": "2026-12-08"
     }
   ]
 }
