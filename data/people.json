@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-08",
+    "updatedAt": "2026-12-09",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2059,6 +2059,40 @@
         }
       ],
       "addedAt": "2026-12-08"
+    },
+    {
+      "id": "jiwon",
+      "name": "金智媛",
+      "originalName": "김지원 · Kim Ji-won",
+      "group": "《泪之女王》",
+      "role": "演员",
+      "countries": [
+        "韩国"
+      ],
+      "category": "drama",
+      "birthDate": "1992-10-19",
+      "height": "164 cm",
+      "weight": "未公开",
+      "bio": "2010 年以广告模特出道，因《继承者们》《太阳的后裔》受到关注；2022 年凭《我的解放日志》首获百想艺术大赏最佳女主角提名，2024 年以《泪之女王》再创事业高峰。",
+      "works": [
+        "《泪之女王》Queen of Tears（2024）",
+        "《我的解放日志》My Liberation Notes（2022）",
+        "《太阳的后裔》Descendants of the Sun（2016）",
+        "《三流之路》Fight for My Way（2017）"
+      ],
+      "alias": "Kim Ji-won",
+      "note": "",
+      "photos": [
+        {
+          "caption": "2026 年 11 月 DUVETICA 品牌活动",
+          "addedAt": "2026-12-09",
+          "file": "images/jiwon-1.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:04112026_Kim_Ji-won_DUVETICA_PHOTOCALL_11.png"
+        }
+      ],
+      "addedAt": "2026-12-09"
     }
   ]
 }
