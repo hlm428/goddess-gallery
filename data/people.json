@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-09",
+    "updatedAt": "2026-12-10",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2093,6 +2093,40 @@
         }
       ],
       "addedAt": "2026-12-09"
+    },
+    {
+      "id": "yuqi",
+      "name": "宋雨琦",
+      "originalName": "송우기 · Song Yuqi",
+      "group": "i-dle",
+      "role": "歌手 · i-dle 主舞 · 词曲创作人",
+      "countries": [
+        "中国"
+      ],
+      "category": "kpop",
+      "birthDate": "1999-09-23",
+      "height": "163 cm",
+      "weight": "未公开",
+      "bio": "1999 年生于北京，2018 年 5 月随 (G)I-DLE（2025 年 5 月更名为 i-dle）以《LATATA》出道，以低沉嗓音和主舞实力著称；2021 年以单曲专辑《A Page》 solo 出道，2024 年发行首张迷你专辑《YUQ1》，并长期担任中国综艺《奔跑吧》固定成员。",
+      "works": [
+        "《TOMBOY》（2022）",
+        "《Queencard》（2023）",
+        "《YUQ1》solo 迷你专辑（2024）",
+        "《A Page》solo 单曲专辑（2021）"
+      ],
+      "alias": "Yuqi",
+      "note": "",
+      "photos": [
+        {
+          "caption": "2026 年 7 月 30 日仁川机场出发",
+          "addedAt": "2026-12-10",
+          "file": "images/yuqi-1.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:30072026_I-DLE_YUQI_Airport_Departure_7.jpg"
+        }
+      ],
+      "addedAt": "2026-12-10"
     }
   ]
 }
