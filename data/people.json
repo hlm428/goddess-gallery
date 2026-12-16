@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-16",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2297,6 +2297,40 @@
         }
       ],
       "addedAt": "2026-12-15"
+    },
+    {
+      "id": "jennie",
+      "name": "金珍妮",
+      "originalName": "김제니 · Kim Jennie（JENNIE）",
+      "group": "BLACKPINK",
+      "role": "歌手 · BLACKPINK 主 Rapper · 领唱",
+      "countries": [
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "1996-01-16",
+      "height": "163 cm",
+      "weight": "未公开",
+      "bio": "韩国歌手、Rapper，童年在新西兰奥克兰留学，2010 年回国加入 YG 当练习生，2016 年 8 月随 BLACKPINK 以《Square One》出道。2018 年以《SOLO》成为团内首位 solo 出道的成员；2023 年创立个人厂牌 ODD ATELIER（OA），2025 年 3 月发行首张个人专辑《Ruby》，2026 年 1 月在第 40 届金唱片奖拿下首届 Artist of the Year 大赏。",
+      "works": [
+        "《SOLO》（2018 solo 单曲）",
+        "《Ruby》个人专辑（2025，含《like JENNIE》《Mantra》）",
+        "BLACKPINK《DDU-DU DDU-DU》（2018）",
+        "《The Idol》HBO 剧集（2023，饰 Dyanne）"
+      ],
+      "alias": "Jennie / 제니 / Jennie Ruby Jane",
+      "note": "",
+      "photos": [
+        {
+          "caption": "2026 年 1 月第 40 届金唱片奖红毯（台北大巨蛋）",
+          "addedAt": "2026-12-16",
+          "file": "images/jennie-1.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Jennie_at_40th_Golden_Disc_Awards_01.png"
+        }
+      ],
+      "addedAt": "2026-12-16"
     }
   ]
 }
