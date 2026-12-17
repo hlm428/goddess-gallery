@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-16",
+    "updatedAt": "2026-12-17",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2331,6 +2331,41 @@
         }
       ],
       "addedAt": "2026-12-16"
+    },
+    {
+      "id": "rose",
+      "name": "朴彩英",
+      "originalName": "박채영 · Park Chae-young（ROSÉ / Roseanne Park）",
+      "group": "BLACKPINK",
+      "role": "歌手 · BLACKPINK 主唱 · 领舞",
+      "countries": [
+        "新西兰",
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "1997-02-11",
+      "height": "168 cm",
+      "weight": "未公开",
+      "bio": "新西兰奥克兰出生、澳大利亚墨尔本长大的韩裔歌手，2012 年在悉尼通过 YG 选拔赴韩当练习生，2016 年 8 月随 BLACKPINK 出道，以辨识度极高的音色担任主唱。2021 年以单曲专辑《-R-》solo 出道；2024 年签约 THEBLACKLABEL，与 Bruno Mars 合作的《APT.》全球大热，同年 12 月发行首张个人专辑《rosie》。",
+      "works": [
+        "《APT.》（2024，与 Bruno Mars 合作）",
+        "《rosie》个人专辑（2024）",
+        "《-R-》solo 单曲专辑（2021，含《On The Ground》《Gone》）",
+        "BLACKPINK《DDU-DU DDU-DU》（2018）"
+      ],
+      "alias": "Rosé / 로제 / Rosie",
+      "note": "",
+      "photos": [
+        {
+          "caption": "2024 年 4 月首尔 Rimowa 新品发布活动",
+          "addedAt": "2026-12-17",
+          "file": "images/rose-1.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Blackpink_Ros%C3%A9_Rimowa_1.jpg"
+        }
+      ],
+      "addedAt": "2026-12-17"
     }
   ]
 }
