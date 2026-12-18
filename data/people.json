@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-17",
+    "updatedAt": "2026-12-18",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2366,6 +2366,40 @@
         }
       ],
       "addedAt": "2026-12-17"
+    },
+    {
+      "id": "lisa",
+      "name": "拉丽莎·玛诺班",
+      "originalName": "ลลิษา มโนบาล · Lalisa Manobal（LISA）",
+      "group": "BLACKPINK",
+      "role": "歌手 · BLACKPINK 主舞 · 领 Rapper · 老幺",
+      "countries": [
+        "泰国"
+      ],
+      "category": "kpop",
+      "birthDate": "1997-03-27",
+      "height": "167 cm",
+      "weight": "未公开",
+      "bio": "泰国武里南府出生的歌手、舞者，2010 年在 YG 泰国选拔中脱颖而出，2011 年赴韩当练习生，2016 年 8 月随 BLACKPINK 出道，是团内唯一的非韩国成员，以主舞和 Rapper 身份闻名。2021 年以单曲专辑《LALISA》solo 出道；2024 年创立个人厂牌 LLOUD 并签约 RCA，2025 年发行首张个人专辑《Alter Ego》，同年以演员身份出演 HBO 剧集《白莲花度假村》第三季。",
+      "works": [
+        "《LALISA》（2021 solo 单曲专辑，含《LALISA》《MONEY》）",
+        "《Alter Ego》个人专辑（2025，含《Rockstar》《New Woman》）",
+        "《白莲花度假村》第三季（2025 HBO 剧集，饰 Mook）",
+        "BLACKPINK《DDU-DU DDU-DU》（2018）"
+      ],
+      "alias": "Lisa / 리사 / ลิซ่า",
+      "note": "",
+      "photos": [
+        {
+          "caption": "2024 年 3 月首尔 Bulgari Studio 活动",
+          "addedAt": "2026-12-18",
+          "file": "images/lisa-1.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:20240314_Lisa_Manoban_07.jpg"
+        }
+      ],
+      "addedAt": "2026-12-18"
     }
   ]
 }
