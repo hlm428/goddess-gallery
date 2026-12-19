@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-18",
+    "updatedAt": "2026-12-19",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2400,6 +2400,40 @@
         }
       ],
       "addedAt": "2026-12-18"
+    },
+    {
+      "id": "irene",
+      "name": "裴珠泫",
+      "originalName": "배주현 · Bae Joo-hyun（IRENE）",
+      "group": "Red Velvet",
+      "role": "歌手 · Red Velvet 队长 · 主 Rapper · 领舞",
+      "countries": [
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "1991-03-29",
+      "height": "160 cm",
+      "weight": "未公开",
+      "bio": "韩国大邱出生的歌手、演员，2009 年加入 SM 娱乐练习五年，2014 年 8 月作为 Red Velvet 队长以《Happiness》出道，是团内视觉担当。2020 年与姜涩琪组成小分队 Red Velvet – Irene & Seulgi 以《Monster》出道；2024 年 11 月以迷你专辑《Like a Flower》solo 出道，也曾主演电影《双人派对》。",
+      "works": [
+        "《Happiness》（2014 Red Velvet 出道单曲）",
+        "《Psycho》（2019 Red Velvet）",
+        "《Monster》（2020 Irene & Seulgi 小分队）",
+        "《Like a Flower》solo 迷你专辑（2024）"
+      ],
+      "alias": "Irene / 아이린",
+      "note": "",
+      "photos": [
+        {
+          "caption": "2025 年 3 月首尔 UGG Dosan 门店开业活动",
+          "addedAt": "2026-12-19",
+          "file": "images/irene-1.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:250320_%EB%A0%88%EB%93%9C%EB%B2%A8%EB%B2%B3_Irene_UGG_Photo_Call.jpg"
+        }
+      ],
+      "addedAt": "2026-12-19"
     }
   ]
 }
