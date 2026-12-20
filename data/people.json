@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-19",
+    "updatedAt": "2026-12-20",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2434,6 +2434,40 @@
         }
       ],
       "addedAt": "2026-12-19"
+    },
+    {
+      "id": "seulgi",
+      "name": "姜涩琪",
+      "originalName": "강슬기 · Kang Seul-gi（SEULGI）",
+      "group": "Red Velvet",
+      "role": "歌手 · Red Velvet 主舞 · 领唱",
+      "countries": [
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "1994-02-10",
+      "height": "161 cm",
+      "weight": "未公开",
+      "bio": "韩国京畿道安山出生的歌手、舞者，2007 年加入 SM 娱乐练习七年，是最早公开的 SM Rookies 之一，2014 年 8 月随 Red Velvet 以《Happiness》出道，担任主舞兼领唱。2020 年与裴珠泫组成小分队 Red Velvet – Irene & Seulgi，2022 年以迷你专辑《28 Reasons》solo 出道，2025 年发行第二张迷你专辑《Accidentally on Purpose》。",
+      "works": [
+        "《28 Reasons》solo 迷你专辑（2022）",
+        "《Accidentally on Purpose》迷你专辑（2025）",
+        "《Monster》（2020 Irene & Seulgi 小分队）",
+        "《Psycho》（2019 Red Velvet）"
+      ],
+      "alias": "Seulgi / 슬기",
+      "note": "",
+      "photos": [
+        {
+          "caption": "2024 年 3 月 Longchamp 活动",
+          "addedAt": "2026-12-20",
+          "file": "images/seulgi-1.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Kang_Seulgi_LONGCHAMP_2024.jpg"
+        }
+      ],
+      "addedAt": "2026-12-20"
     }
   ]
 }
