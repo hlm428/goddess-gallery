@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-20",
+    "updatedAt": "2026-12-21",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2468,6 +2468,40 @@
         }
       ],
       "addedAt": "2026-12-20"
+    },
+    {
+      "id": "wendy",
+      "name": "孙承完",
+      "originalName": "손승완 · Son Seung-wan（WENDY）",
+      "group": "Red Velvet",
+      "role": "歌手 · Red Velvet 主唱",
+      "countries": [
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "1994-02-21",
+      "height": "160 cm",
+      "weight": "未公开",
+      "bio": "韩国首尔出生的歌手，童年在加拿大生活，2012 年在 SM 娱乐加拿大全球选秀被选中，2014 年 8 月随 Red Velvet 以《Happiness》出道，担任主唱。2021 年以迷你专辑《Like Water》solo 出道，也曾主持 SBS 电台《Wendy 的 Young Street》；2025 年与 SM 娱乐的个人合约结束后签约 ASND，仍以 Red Velvet 成员活动。",
+      "works": [
+        "《Like Water》solo 迷你专辑（2021）",
+        "《Wish You Hell》迷你专辑（2024）",
+        "《Happiness》（2014 Red Velvet 出道单曲）",
+        "《Psycho》（2019 Red Velvet）"
+      ],
+      "alias": "Wendy / 웬디",
+      "note": "",
+      "photos": [
+        {
+          "caption": "2025 年 3 月首尔 Vanessa Bruno 活动拍照会",
+          "addedAt": "2026-12-21",
+          "file": "images/wendy-1.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Red_Velvet_Wendy_2025-03-20.png"
+        }
+      ],
+      "addedAt": "2026-12-21"
     }
   ]
 }
