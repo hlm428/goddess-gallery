@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-23",
+    "updatedAt": "2026-12-24",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2570,6 +2570,41 @@
         }
       ],
       "addedAt": "2026-12-23"
+    },
+    {
+      "id": "lily",
+      "name": "朴珍",
+      "originalName": "박진 · Lily Jin Park Morrow（LILY）",
+      "group": "NMIXX",
+      "role": "歌手 · NMIXX 主唱 · 大姐",
+      "countries": [
+        "韩国",
+        "澳大利亚"
+      ],
+      "category": "kpop",
+      "birthDate": "2002-10-17",
+      "height": "约 163–165 cm",
+      "weight": "未公开",
+      "bio": "出生于澳大利亚维多利亚州 Marysville，父亲为澳大利亚人、母亲为韩国人，2014 年参加 SBS《K-pop Star 4》获得第四名后签约 JYP 娱乐。2022 年 2 月随 NMIXX 以单曲《O.O》出道，是团内大姐和主唱，以宽广音域和高音见长，也参与过《Crescendo》等歌曲的作词。",
+      "works": [
+        "《O.O》（2022 NMIXX 出道单曲）",
+        "《Love Me Like This》（2023 NMIXX）",
+        "《DASH》（2024 NMIXX）",
+        "《Blue Valentine》（2025 NMIXX）"
+      ],
+      "alias": "Lily / 릴리",
+      "note": "身高公开资料有 163–166 cm 等不同说法，此处取约数；体重未见官方公布。",
+      "photos": [
+        {
+          "caption": "2026 年 9 月机场出发",
+          "addedAt": "2026-12-24",
+          "file": "images/lily-1.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:11092026_Lily_NMIXX_Airport_Departure_3.png"
+        }
+      ],
+      "addedAt": "2026-12-24"
     }
   ]
 }
