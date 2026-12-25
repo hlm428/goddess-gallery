@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-24",
+    "updatedAt": "2026-12-25",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2605,6 +2605,40 @@
         }
       ],
       "addedAt": "2026-12-24"
+    },
+    {
+      "id": "bae",
+      "name": "裴真率",
+      "originalName": "배진솔 · Bae Jin-sol（BAE）",
+      "group": "NMIXX",
+      "role": "歌手 · NMIXX 领唱 · 舞者",
+      "countries": [
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "2004-12-28",
+      "height": "约 170 cm",
+      "weight": "未公开",
+      "bio": "出生于韩国釜山、在庆尚南道梁山长大，初中放学路上被 JYP 娱乐星探发掘，2018 年 12 月进入公司练习。2021 年 10 月作为 NMIXX 第五位成员公开，2022 年 2 月随团以单曲《O.O》出道，是团内身高最高的成员，以略带沙哑的低音音色和领唱实力见长。",
+      "works": [
+        "《O.O》（2022 NMIXX 出道单曲）",
+        "《Love Me Like This》（2023 NMIXX）",
+        "《DASH》（2024 NMIXX）",
+        "《Blue Valentine》（2025 NMIXX）"
+      ],
+      "alias": "Bae / 배이",
+      "note": "身高公开资料有 170–171 cm 等不同说法，此处取约数；体重未见官方公布。",
+      "photos": [
+        {
+          "caption": "2026 年 9 月机场出发",
+          "addedAt": "2026-12-25",
+          "file": "images/bae-1.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:11092026_Bae_NMIXX_Airport_Departure_1.jpg"
+        }
+      ],
+      "addedAt": "2026-12-25"
     }
   ]
 }
