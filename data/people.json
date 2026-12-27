@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-25",
+    "updatedAt": "2026-12-27",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2639,6 +2639,74 @@
         }
       ],
       "addedAt": "2026-12-25"
+    },
+    {
+      "id": "nmixx-jiwoo",
+      "name": "金智宇",
+      "originalName": "김지우 · Kim Ji-woo（JIWOO）",
+      "group": "NMIXX",
+      "role": "歌手 · NMIXX 主 rapper · 歌唱 · 舞者",
+      "countries": [
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "2005-04-13",
+      "height": "约 161–162 cm",
+      "weight": "未公开",
+      "bio": "出生于韩国京畿道南杨州市，早年学街舞，2018 年加入 JYP 娱乐练习。2021 年 8 月作为 NMIXX 最早公开的三位成员之一亮相，2022 年 2 月随团以单曲《O.O》出道，在团内担任主 rapper，同时兼歌唱与舞者，以利落的 rap 节奏和舞蹈表现见长。",
+      "works": [
+        "《O.O》（2022 NMIXX 出道单曲）",
+        "《Love Me Like This》（2023 NMIXX）",
+        "《DASH》（2024 NMIXX）",
+        "《Blue Valentine》（2025 NMIXX）"
+      ],
+      "alias": "Jiwoo / 지우",
+      "note": "身高公开资料有 161–162 cm 等不同说法，此处取约数；体重未见官方公布。与 Hearts2Hearts 崔志宇（Jiwoo）为不同人物。",
+      "photos": [
+        {
+          "caption": "2026 年 9 月机场出发",
+          "addedAt": "2026-12-26",
+          "file": "images/nmixx-jiwoo-1.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:11092026_Jiwoo_NMIXX_Airport_Departure_2.jpg"
+        }
+      ],
+      "addedAt": "2026-12-26"
+    },
+    {
+      "id": "kyujin",
+      "name": "张圭珍",
+      "originalName": "장규진 · Jang Kyu-jin（KYUJIN）",
+      "group": "NMIXX",
+      "role": "歌手 · NMIXX 主舞 · rapper · 忙内",
+      "countries": [
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "2006-05-26",
+      "height": "约 164–166 cm",
+      "weight": "未公开",
+      "bio": "出生于韩国京畿道城南市盆唐区，自幼在舞蹈学院学习，2018 年通过非公开试镜加入 JYP 娱乐。2021 年 8 月作为 NMIXX 最早公开的三位成员之一亮相，2022 年 2 月随团以单曲《O.O》出道，是团内忙内，担任主舞并兼 rapper 与歌唱。",
+      "works": [
+        "《O.O》（2022 NMIXX 出道单曲）",
+        "《Love Me Like This》（2023 NMIXX）",
+        "《DASH》（2024 NMIXX）",
+        "《Blue Valentine》（2025 NMIXX）"
+      ],
+      "alias": "Kyujin / 규진",
+      "note": "身高公开资料有 164–167 cm 等不同说法，未见官方确认，此处取约数；体重未见官方公布。",
+      "photos": [
+        {
+          "caption": "2025 年 6 月机场出发",
+          "addedAt": "2026-12-27",
+          "file": "images/kyujin-1.jpg",
+          "credit": "티비텐 TV10",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:250627_Kyujin_(NMIXX)_Airport_Departure.jpg"
+        }
+      ],
+      "addedAt": "2026-12-27"
     }
   ]
 }
