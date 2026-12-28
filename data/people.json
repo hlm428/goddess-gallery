@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-27",
+    "updatedAt": "2026-12-28",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2707,6 +2707,41 @@
         }
       ],
       "addedAt": "2026-12-27"
+    },
+    {
+      "id": "ella",
+      "name": "艾拉·格罗斯",
+      "originalName": "Ella McKenzie Gross · 엘라（ELLA）",
+      "group": "MEOVV",
+      "role": "歌手 · 模特 · 演员 · MEOVV 忙内",
+      "countries": [
+        "美国",
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "2008-12-01",
+      "height": "约 167–168 cm",
+      "weight": "未公开",
+      "bio": "出生于美国洛杉矶，母亲为韩国人、父亲为德裔美国人；两岁起当童模，为 H&M、GAP、Zara 等品牌拍摄，2018 年签约 The Black Label。2024 年 8 月作为 MEOVV 第一位公开成员亮相，同年 9 月随团以《MEOW》出道，是团内忙内。",
+      "works": [
+        "《MEOW》（2024 MEOVV 出道单曲）",
+        "《HANDS UP》（2025 MEOVV）",
+        "《MY EYES OPEN VVIDE》（2025 MEOVV EP）",
+        "《星际迷航：皮卡德》第一季客串少年 Soji（2020）"
+      ],
+      "alias": "Ella / 엘라 / 埃拉 / Nabi 나비",
+      "note": "身高公开资料多写 168 cm，也有 167–168 cm 的说法，未见官方确认，此处取约数；体重未见官方公布。",
+      "photos": [
+        {
+          "caption": "2026 年 2 月 Graff 品牌活动",
+          "addedAt": "2026-12-28",
+          "file": "images/ella-1.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:022626_Ella_Gross_at_a_Graff_brand_event_04.jpg"
+        }
+      ],
+      "addedAt": "2026-12-28"
     }
   ]
 }
