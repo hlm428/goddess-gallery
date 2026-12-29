@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-28",
+    "updatedAt": "2026-12-29",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2742,6 +2742,41 @@
         }
       ],
       "addedAt": "2026-12-28"
+    },
+    {
+      "id": "gawon",
+      "name": "李嘉元",
+      "originalName": "이가원 · Lee Ga-won · GAWON（가원）",
+      "group": "MEOVV",
+      "role": "歌手 · 模特 · MEOVV 主唱 / Rapper",
+      "countries": [
+        "美国",
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "2005-04-27",
+      "height": "约 173 cm",
+      "weight": "未公开",
+      "bio": "出生于美国俄亥俄州的韩裔美国人，英文名 Chloe Lee，幼时随家人迁居韩国；曾是 YG 娱乐练习生，也当过模特、出演 Adidas 广告。2024 年 8 月作为 MEOVV 第二位公开成员亮相，同年 9 月随团以《MEOW》出道。",
+      "works": [
+        "《MEOW》（2024 MEOVV 出道单曲）",
+        "《TOXIC》（2024 MEOVV，参与作词）",
+        "《HANDS UP》（2025 MEOVV）",
+        "《MY EYES OPEN VVIDE》（2025 MEOVV EP）"
+      ],
+      "alias": "Gawon / 가원 / Chloe Lee / 李嘉元",
+      "note": "身高公开资料多写 173 cm，也有 174–175 cm 的说法，未见官方确认，此处取约数；体重未见官方公布。MEOVV 官方未公布固定队内定位，主唱 / Rapper 为公开资料的常见说法。",
+      "photos": [
+        {
+          "caption": "2025 年 6 月 Prada Days of Summer 快闪店拍照活动",
+          "addedAt": "2026-12-29",
+          "file": "images/gawon-1.jpg",
+          "credit": "K-POPIT 케이팝잇",
+          "license": "CC BY 3.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Gawon_at_PRADA_Photo_Call_in_2025_01.jpg"
+        }
+      ],
+      "addedAt": "2026-12-29"
     }
   ]
 }
