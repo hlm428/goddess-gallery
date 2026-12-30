@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-29",
+    "updatedAt": "2026-12-30",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2777,6 +2777,40 @@
         }
       ],
       "addedAt": "2026-12-29"
+    },
+    {
+      "id": "ahyeon",
+      "name": "郑雅贤",
+      "originalName": "정아현 · Jung Ah-hyeon（AHYEON 아현）",
+      "group": "BABYMONSTER",
+      "role": "歌手 · BABYMONSTER 主唱 / Rapper · 中心",
+      "countries": [
+        "韩国"
+      ],
+      "category": "kpop",
+      "birthDate": "2007-04-11",
+      "height": "约 163 cm",
+      "weight": "未公开",
+      "bio": "出生于韩国江原道春川市，2018 年加入 YG 娱乐当练习生，2023 年 1 月作为 BABYMONSTER 第二位公开成员亮相。因健康原因未参加 2023 年 11 月的六人出道，2024 年 4 月随七人完整体以迷你专辑《BABYMONS7ER》正式出道，歌唱、说唱与舞蹈俱佳。",
+      "works": [
+        "《SHEESH》（2024 BABYMONSTER）",
+        "《BABYMONS7ER》（2024 迷你专辑）",
+        "《DRIP》（2024 BABYMONSTER）",
+        "《FOREVER》（2024 BABYMONSTER）"
+      ],
+      "alias": "Ahyeon / 아현 / 雅贤",
+      "note": "身高公开资料多写 163 cm，也有 161 cm 的说法，未见官方确认，此处取约数；体重未见官方公布。BABYMONSTER 官方未公布固定队内定位，主唱 / Rapper / 中心为公开资料的常见说法。",
+      "photos": [
+        {
+          "caption": "2026 年 8 月 Summer Sonic 东京舞台",
+          "addedAt": "2026-12-30",
+          "file": "images/ahyeon-1.jpg",
+          "credit": "Farouk Azim",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Ahyeon_Summer_Sonic_2026.jpg"
+        }
+      ],
+      "addedAt": "2026-12-30"
     }
   ]
 }
