@@ -2,7 +2,7 @@
   "meta": {
     "title": "每日图鉴",
     "subtitle": "每天一张真照片，认识一位有意思的人",
-    "updatedAt": "2026-12-30",
+    "updatedAt": "2027-01-01",
     "note": "照片均为真实人物照片，来源与授权见每张照片的「图源」；人物资料据公开资料整理，年龄按出生日期实时计算。体重仅在官方或可靠媒体明确公布时填写。"
   },
   "people": [
@@ -2811,6 +2811,74 @@
         }
       ],
       "addedAt": "2026-12-30"
+    },
+    {
+      "id": "ruka",
+      "name": "河井瑠花",
+      "originalName": "河井 瑠花 · Kawai Ruka（루카 / RUKA）",
+      "group": "BABYMONSTER",
+      "role": "歌手 · BABYMONSTER 主舞 / 主 Rapper · 大姐",
+      "countries": [
+        "日本"
+      ],
+      "category": "kpop",
+      "birthDate": "2002-03-20",
+      "height": "约 159 cm",
+      "weight": "未公开",
+      "bio": "出生于日本山口县，曾是日本女团 Shibu3 Project 成员；2018 年左右加入 YG 娱乐当练习生，是 BABYMONSTER 练习时间最长的成员之一。2023 年 11 月随团以《BATTER UP》出道，以利落的说唱和舞蹈见长，是团内年纪最大的成员。",
+      "works": [
+        "《BATTER UP》（2023 BABYMONSTER 出道单曲）",
+        "《SHEESH》（2024 BABYMONSTER）",
+        "《BABYMONS7ER》（2024 迷你专辑）",
+        "《DRIP》（2024 BABYMONSTER）"
+      ],
+      "alias": "Ruka / 루카 / Iruka",
+      "note": "身高公开资料说法不一：早期多写 164–165 cm，2026 年公开资料更新为 159 cm，此处取约数；体重未见官方公布。BABYMONSTER 官方未公布固定队内定位，主舞 / 主 Rapper 为公开资料的常见说法。",
+      "photos": [
+        {
+          "caption": "2026 年 8 月新加坡 Adidas Orchard Ignition 活动",
+          "addedAt": "2026-12-31",
+          "file": "images/ruka-1.jpg",
+          "credit": "Asalover2004",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Adidas_Orchard_Ignition_Event_X_Babymonster_-_Ruka_30082026.jpg"
+        }
+      ],
+      "addedAt": "2026-12-31"
+    },
+    {
+      "id": "pharita",
+      "name": "帕丽塔",
+      "originalName": "ภาริตา ไชยคง · Pharita Chaikong（PHARITA 파리타）",
+      "group": "BABYMONSTER",
+      "role": "歌手 · BABYMONSTER 主唱",
+      "countries": [
+        "泰国"
+      ],
+      "category": "kpop",
+      "birthDate": "2005-08-26",
+      "height": "约 167 cm",
+      "weight": "未公开",
+      "bio": "出生于泰国曼谷，幼时做过儿童模特并参加模特比赛，也曾出演泰国选秀节目《Idol Paradise》；后来加入 YG 娱乐当练习生。2023 年 11 月随 BABYMONSTER 以《BATTER UP》出道，嗓音清亮，英语流利，常在海外采访中担任沟通角色。",
+      "works": [
+        "《BATTER UP》（2023 BABYMONSTER 出道单曲）",
+        "《SHEESH》（2024 BABYMONSTER）",
+        "《BABYMONS7ER》（2024 迷你专辑）",
+        "《DRIP》（2024 BABYMONSTER）"
+      ],
+      "alias": "Pharita / 파리타 / Look Pear",
+      "note": "身高公开资料说法不一，多写 167 cm，也有 170–171 cm 的说法，未见官方确认，此处取约数；体重未见官方公布。BABYMONSTER 官方未公布固定队内定位，主唱为公开资料的常见说法。",
+      "photos": [
+        {
+          "caption": "2026 年 8 月新加坡 Adidas Orchard Ignition 活动",
+          "addedAt": "2027-01-01",
+          "file": "images/pharita-1.jpg",
+          "credit": "Asalover2004",
+          "license": "CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:Adidas_Orchard_Ignition_Event_X_Babymonster_-_Pharita_30082026.jpg"
+        }
+      ],
+      "addedAt": "2027-01-01"
     }
   ]
 }
